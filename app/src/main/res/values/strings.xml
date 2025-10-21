@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FirebaseProject</string>
+    <string name="open_navigation_drawer">Open Navigation Drawer</string>
+    <string name="close_navigation_drawer">Close Navigation Drawer</string>
+    <string name="delete">ff\n</string>
+    <string name="more">dd\n</string>
+</resources>

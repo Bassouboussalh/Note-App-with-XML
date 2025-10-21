@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300560910360",
+    "project_id": "myfirstproject-9c0c7",
+    "storage_bucket": "myfirstproject-9c0c7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300560910360:android:ee1756ebd0a40db2da5b6d",
+        "android_client_info": {
+          "package_name": "com.boussalh.firebaseproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDexToqYwQxxSZL-Ebrrn56geVmbCZBJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
